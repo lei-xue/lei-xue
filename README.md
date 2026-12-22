@@ -1,6 +1,6 @@
 # Hi, I'm Sherry (Lei) Xue
 
-Full-stack developer building practical web apps, from healthcare tooling to data dashboards to client sites. Certified pharmacy technician (CPhT), currently learning healthcare interop (FHIR, pharmacy workflows). I write about what I build at [blog.leixue.dev](https://blog.leixue.dev).
+Full-stack developer building practical web apps, from healthcare tooling to data dashboards to client sites. . I write about what I build at [blog.leixue.dev](https://blog.leixue.dev).
 
 Tech: TypeScript/JavaScript, Python, SQL · React, Next.js, Tailwind · Node.js, Express, PostgreSQL · LLM integration, RAG · Docker, Cloudflare, CI/CD, Vitest, Playwright
 
